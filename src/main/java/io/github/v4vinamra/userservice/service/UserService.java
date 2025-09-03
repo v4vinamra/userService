@@ -1,8 +1,8 @@
-package com.singhdevhub.userservice.service;
+package io.github.v4vinamra.userservice.service;
 
-import com.singhdevhub.userservice.entities.UserInfo;
-import com.singhdevhub.userservice.entities.UserInfoDto;
-import com.singhdevhub.userservice.repository.UserRepository;
+import io.github.v4vinamra.userservice.entities.UserInfo;
+import io.github.v4vinamra.userservice.entities.UserInfoDto;
+import io.github.v4vinamra.userservice.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

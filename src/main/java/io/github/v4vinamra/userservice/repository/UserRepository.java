@@ -1,6 +1,6 @@
-package com.singhdevhub.userservice.repository;
+package io.github.v4vinamra.userservice.repository;
 
-import com.singhdevhub.userservice.entities.UserInfo;
+import io.github.v4vinamra.userservice.entities.UserInfo;
 import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.stereotype.Repository;

@@ -1,7 +1,7 @@
-package com.singhdevhub.userservice.deserializer;
+package io.github.v4vinamra.userservice.deserializer;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.singhdevhub.userservice.entities.UserInfoDto;
+import io.github.v4vinamra.userservice.entities.UserInfoDto;
 import org.apache.kafka.common.serialization.Deserializer;
 
 import java.util.Map;

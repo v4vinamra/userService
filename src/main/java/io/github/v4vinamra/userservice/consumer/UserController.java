@@ -1,7 +1,7 @@
-package com.singhdevhub.userservice.consumer;
+package io.github.v4vinamra.userservice.consumer;
 
-import com.singhdevhub.userservice.entities.UserInfoDto;
-import com.singhdevhub.userservice.service.UserService;
+import io.github.v4vinamra.userservice.entities.UserInfoDto;
+import io.github.v4vinamra.userservice.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

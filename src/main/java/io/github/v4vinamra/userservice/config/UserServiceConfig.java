@@ -1,4 +1,4 @@
-package com.singhdevhub.userservice.config;
+package io.github.v4vinamra.userservice.config;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.context.annotation.Bean;
